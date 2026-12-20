@@ -21,14 +21,14 @@ All user interaction is done through `JOptionPane` dialogs.
 
 ## Project Structure
 QuickChat/Part3/src/main/java/com/mycompany/part3/
-├── Part3.java -- Main application: registration, login, menu, message management
-├── message.java -- Message model: ID, recipient, content, hash, JSON storage
-├── LoginUser.java -- Login logic with retry loop and testable helper
+Part3.java -- Main application: registration, login, menu, message management
+message.java -- Message model: ID, recipient, content, hash, JSON storage
+LoginUser.java -- Login logic with retry loop and testable helper
 
 QuickChat/Part3/src/test/java/com/mycompany/part3/
-├── Part3Test.java -- JUnit 5 tests for registration/validation
-├── messageTest.java -- JUnit 5 tests for message compose, hash, recipient
-└── LoginUserTest.java -- JUnit 5 tests for login validation
+Part3Test.java -- JUnit 5 tests for registration/validation
+messageTest.java -- JUnit 5 tests for message compose, hash, recipient
+LoginUserTest.java -- JUnit 5 tests for login validation
 
 
 ---
